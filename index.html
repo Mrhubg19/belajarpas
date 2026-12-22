@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kenali kecenderungan gaya belajarmu melalui kuis singkat BelajarPas.">
+  <title>BelajarPas — Kuis Gaya Belajar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header container">
+    <a class="logo" href="#home">Belajar<span>Pas</span>.</a>
+    <span class="header-note">Kenali cara belajar yang cocok untukmu</span>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">✨ KUIS SINGKAT · 3–5 MENIT</span>
+        <h1>Belajar lebih nyaman, mulai dari <span>kenali dirimu.</span></h1>
+        <p class="lead">Jawab 8 pertanyaan sederhana untuk mengeksplorasi kecenderungan gaya belajarmu dan mendapatkan tips yang bisa langsung dicoba.</p>
+        <div class="hero-actions">
+          <button class="btn" id="startQuiz">Mulai Kuis Gratis <span aria-hidden="true">→</span></button>
+          <span class="microcopy">Tanpa login · Hasil langsung</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi gaya belajar">
+        <div class="orbit"><div class="brain">🧠</div></div>
+        <span class="float-tag tag-visual">👀 Visual</span>
+        <span class="float-tag tag-audio">🎧 Auditori</span>
+        <span class="float-tag tag-kinesthetic">🏃 Kinestetik</span>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Belajar kok rasanya belum pas?</h2>
+          <p>Mungkin kamu belum menemukan pendekatan yang paling nyaman untuk memahami materi.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">📚</span><h3>Materi sulit diingat</h3><p>Sudah membaca berulang kali, tetapi masih sulit menangkap inti pelajaran.</p></article>
+          <article class="feature-card"><span class="feature-icon">⏳</span><h3>Waktu belajar terasa lama</h3><p>Kamu ingin belajar lebih terarah tanpa mencoba metode secara acak.</p></article>
+          <article class="feature-card"><span class="feature-icon">💡</span><h3>Bingung mulai dari mana</h3><p>Belum tahu aktivitas belajar apa yang bisa dicoba lebih dulu.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading">
+        <h2>Kenali tiga kecenderungan belajar</h2>
+        <p>Setiap orang bisa menggunakan kombinasi pendekatan berikut.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="style-card"><span class="feature-icon">👀</span><h3>Visual</h3><p>Terbantu oleh gambar, warna, diagram, dan catatan yang tertata.</p></article>
+        <article class="style-card"><span class="feature-icon">🎧</span><h3>Auditori</h3><p>Terbantu dengan mendengar penjelasan, berdiskusi, atau mengulang secara lisan.</p></article>
+        <article class="style-card"><span class="feature-icon">🏃</span><h3>Kinestetik</h3><p>Terbantu dengan praktik, simulasi, gerakan, dan mencoba langsung.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-heading"><h2>Hanya 3 langkah</h2><p>Ringkas, sederhana, dan bisa dilakukan lewat HP.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">1</span><h3>Jawab 8 soal</h3><p>Pilih jawaban yang paling menggambarkan kebiasaanmu.</p></article>
+          <article class="step-card"><span class="step-number">2</span><h3>Isi data singkat</h3><p>Masukkan nama dan email dummy untuk membuka hasil.</p></article>
+          <article class="step-card"><span class="step-number">3</span><h3>Lihat hasilmu</h3><p>Dapatkan kecenderungan gaya belajar dan tips praktis.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container cta-section">
+      <div class="cta-box"><h2>Siap menemukan cara belajarmu?</h2><p>Luangkan beberapa menit untuk mengenali kebiasaan belajarmu.</p><button class="btn btn-light" id="startQuizBottom">Coba Kuis Sekarang →</button></div>
+    </section>
+  </main>
+
+  <footer class="container footer"><a class="logo" href="#home">Belajar<span>Pas</span>.</a><p>Proyek demo fiktif · Bukan alat diagnosis atau penilaian akademik.</p><p>© 2026 BelajarPas</p></footer>
+
+  <section id="quizApp" class="quiz-area" hidden>
+    <div class="container">
+      <a class="logo quiz-logo" href="#" id="backHome">Belajar<span>Pas</span>.</a>
+      <div class="quiz-panel">
+        <button class="text-button" id="exitQuiz">← Kembali ke beranda</button>
+        <div id="quizContent" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
